@@ -1,4 +1,4 @@
-{% set version = "1.0.1" %}
+{% set version = "1.1.0" %}
 
 package:
   name: weasel
@@ -6,7 +6,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/w/weasel/weasel-{{ version }}.tar.gz
-  sha256: ca5dbfd24002dd85bd8a73a7f02d2471744c1b1a64d25698e05bb587a099a43e
+  sha256: 9d7a05e976956a2506e9b0c7615187b0591f7922153070a98e8bb25272892639
   patches:
     - patches/0001-loosen-expected-error-in-test_project_config_interpo.patch
 
