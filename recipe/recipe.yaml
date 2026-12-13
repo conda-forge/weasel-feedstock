@@ -40,6 +40,7 @@ requirements:
     - wasabi >=0.9.1
     # third-party libraries
     - httpx >=0.24.0
+    - httpx2 >=2.1.0
     - packaging >=20.0
     - pydantic >=2.0.0
     - requests >=2.13.0,<3.0.0
