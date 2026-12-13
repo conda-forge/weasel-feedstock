@@ -17,7 +17,6 @@ Weasel lets you manage and share end-to-end workflows for different use
 cases and domains, and orchestrate training, packaging and serving your
 custom pipelines.
 
-
 Current build status
 ====================
 
